@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { @apply bg-slate-50 text-slate-800 antialiased; }
+.card { @apply rounded-xl border border-slate-200 bg-white shadow-sm; }
+.btn { @apply inline-flex items-center justify-center rounded-lg px-3.5 py-2 text-sm font-medium transition; }
+.btn-primary { @apply bg-brand-700 text-white hover:bg-brand-900; }
+.btn-ghost { @apply border border-slate-300 bg-white text-slate-700 hover:bg-slate-100; }
+.btn:disabled { @apply cursor-not-allowed opacity-50; }
+:focus-visible { outline: 2px solid #0369a1; outline-offset: 3px; }
+::selection { background: #e0f2fe; color: #0c4a6e; }
+input, textarea { caret-color: #0369a1; }
+@media (max-width: 767px) {
+  input:not([type="checkbox"]):not([type="range"]), textarea, select { font-size: 16px; }
+}
