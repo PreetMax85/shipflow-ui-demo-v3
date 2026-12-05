@@ -1,0 +1,13 @@
+Retries
+=======
+
+Invalid-JSON retries: 0
+All 20 final replies parsed as valid JSON on the first attempt.
+
+Notes:
+- c06_A and c10_B were re-run on hy4-flash-free for model consistency with the
+  final run. These were consistency redos, not retries caused by invalid JSON.
+- The earlier c10_B reply from the deepseek-free in-chat pilot contained two
+  findings. The final hy4-flash-free c10_B reply is an empty findings array and
+  supersedes it for model consistency.
+- No reply was edited.

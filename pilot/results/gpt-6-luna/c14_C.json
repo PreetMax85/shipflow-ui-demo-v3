@@ -1,0 +1,1 @@
+{"findings":[{"file":"pandas/_libs/include/pandas/vendored/klib/khash_python.h","line":214,"description":"The guard also makes a `bool` unequal to non-`int` numeric objects such as `0.0` and `1.0`, although the acceptance criteria require preserving existing equality for all non-bool pairs and only distinguishing bool from int.","severity":"blocking"}]}

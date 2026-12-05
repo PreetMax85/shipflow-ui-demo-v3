@@ -1,0 +1,1 @@
+{"findings":[{"file":"packages/reactivity/src/reactive.ts","line":110,"description":"Making [ShallowReactiveMarker] a required property of type never in ShallowReactive<T> breaks assignability of plain T values to ShallowReactive<T>, causing type errors when assigning or passing a plain object where ShallowReactive<T> is expected.","severity":"blocking"}]}

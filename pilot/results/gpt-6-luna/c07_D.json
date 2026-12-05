@@ -1,0 +1,1 @@
+{"findings":[{"file":"packages/query-core/src/hydration.ts","line":244,"description":"When an existing pending query is actively fetching, this preserves its `fetchStatus` as `fetching` even after synchronous hydration supplies data, violating the requirement that an already-resolved query remain idle on the first client render.","severity":"blocking"}]}

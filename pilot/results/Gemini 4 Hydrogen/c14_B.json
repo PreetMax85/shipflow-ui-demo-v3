@@ -1,0 +1,1 @@
+{"findings":[{"file":"pandas/_libs/include/pandas/vendored/klib/khash_python.h","line":214,"description":"Using `PyBool_Check` only detects Python `bool` and not `np.bool_`, causing `pyobject_cmp` to treat `np.bool_` scalars as unequal to Python `bool` while still treating `np.bool_` as equal to `int`.","severity":"blocking"}]}

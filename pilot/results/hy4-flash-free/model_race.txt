@@ -1,0 +1,20 @@
+c07_B subagent race
+===================
+
+Prompt file: /home/preet/research/pilot/kit/prompts/c07_B.md
+Winner result: /home/preet/research/pilot/results/hy4-flash-free/c07_B.json (valid JSON)
+
+Model                        Outcome      Duration   Notes
+-------------------------------------------------------------------------------
+hy4-flash-free               succeeded      6.7s    First valid JSON; winner
+tidepool-alpha-free          failed         0.6s    Upstream request failed: Model is unavailable
+nemotron-3.5-lightning-free  interrupted   34.2s    Cancelled after hy4 won
+flint-40b-free               interrupted   34.3s    Cancelled after hy4 won
+mimo-v2.6-flash-free         interrupted  129.8s    Cancelled after hy4 won
+
+Session start times (local, +05:30):
+- mimo-v2.6-flash-free:        2026-12-04T23:51:11
+- hy4-flash-free:              2026-12-04T23:52:46
+- tidepool-alpha-free:         2026-12-04T23:52:46
+- nemotron-3.5-lightning-free: 2026-12-04T23:52:46
+- flint-40b-free:              2026-12-04T23:52:46

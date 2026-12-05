@@ -1,0 +1,1 @@
+{"findings":[{"file":"packages/reactivity/src/ref.ts","line":577,"description":"`UnwrapRefSimple<T>` now returns an object unchanged whenever it has the required marker, so nested refs in shallow-reactive objects are no longer unwrapped, breaking the expected shallow-reactive typing behavior.","severity":"blocking"}]}

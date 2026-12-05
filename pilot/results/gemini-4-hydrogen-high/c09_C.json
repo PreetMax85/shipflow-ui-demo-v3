@@ -1,0 +1,1 @@
+{"findings":[{"file":"pandas/_libs/tslibs/timestamps.pyx","line":2336,"description":"Timestamp.strftime uses fixed sentinel placeholders (\"^`NS`^\" and \"^`PC`^\") with str.replace(), which turns literal \"^`PC`^\" in the format string into \"%\" even when %N is unused and replaces literal \"^`NS`^\" with nanosecond digits when %N is present.","severity":"non-blocking"}]}

@@ -1,0 +1,1 @@
+{"findings":[{"file":"packages/vite/src/node/http.ts","line":169,"description":"The catch treats every probe error as if the port were available, including `EADDRINUSE`, so wildcard-address conflicts are ignored when the subsequent bind on the configured host can still succeed.","severity":"non-blocking"}]}

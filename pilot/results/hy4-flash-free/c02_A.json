@@ -1,0 +1,1 @@
+{"findings":[{"file":"sklearn/utils/validation.py","line":477,"description":"Converting every dataframe/series to a narwhals object in `_make_indexable` changes the return type of its `indexable` alias used by `train_test_split` and CV splitting; narwhals objects lack `iloc`/`ndim` and cannot be row-indexed by `_safe_indexing`, so dataframe inputs break.","severity":"blocking"}]}

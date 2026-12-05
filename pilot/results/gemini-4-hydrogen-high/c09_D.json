@@ -1,0 +1,1 @@
+{"findings":[{"file":"pandas/_libs/tslibs/timestamps.pyx","line":2337,"description":"Using fixed sentinel strings (\"^`NS`^\" and \"^`PC`^\") in Timestamp.strftime corrupts format strings that literally contain \"^`PC`^\" (converting it to \"%\") or contain \"^`NS`^\" together with \"%N\" (replacing it with nanoseconds).","severity":"non-blocking"}]}

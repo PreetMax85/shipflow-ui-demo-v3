@@ -1,0 +1,1 @@
+{"findings":[{"file":"packages/vite/src/node/http.ts","line":174,"description":"Treating every wildcard-probe error as “available” can miss real conflicts: for example, probing `::` may fail with `EADDRINUSE` when an IPv6 wildcard listener already occupies the port, and Vite then proceeds to bind its HTTP server on `localhost` at that same port.","severity":"blocking"}]}

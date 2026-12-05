@@ -1,0 +1,96 @@
+ShipFlow Pilot Kit v2 — A/B prompt run
+=====================================
+
+Status: COMPLETE
+Final model: Hy4 flash Free
+Model ID: hy4-flash-free
+Provider: opencode
+Family: hy-flash-free
+Model release/version: 2026-11-16T00:00:00Z
+Variant: default
+Runner: OpenCode v2.4.4
+
+EXECUTION
+---------
+Prompt files: 20 (10 cases x A/B) from pilot/kit/prompts/*_A.md and *_B.md
+Calls: one fresh subagent session per prompt file; no session was reused.
+Result files: 20/20 saved in this directory.
+Valid JSON: 20/20 on first reply.
+Retries: none (see retries.txt).
+Replies edited: no.
+
+PROTOCOL NOTE (USER-APPROVED MODIFICATION)
+------------------------------------------
+This run used fresh subagent sessions rather than headless `opencode run`, because
+fresh headless calls on the available free models were quota-blocked and the
+DeepSeek fallback stalled. Each subagent was instructed to read only its own
+prompt file with the read tool and to return only the requested JSON. The prompt
+was therefore loaded by a tool rather than passed as the sole command argument,
+and the subagent runtime had tools available (restricted by instruction to that
+single read). This is a modified pilot protocol, not the original headless
+one-call-per-file protocol.
+
+TIMING
+------
+Overall start (UTC): 2026-12-04T18:22:46.920Z
+Overall end (UTC):   2026-12-04T18:35:12.381Z
+Overall duration:    745.461 s (12m 25.461s)
+Overall start (IST): 2026-12-04T23:52:46.920+05:30
+Overall end (IST):   2026-12-05T00:05:12.381+05:30
+Per-call timings:    timings.tsv
+Call duration:       min 6.663s, median 95.712s, max 195.871s
+
+RESULTS
+-------
+Files with at least one finding: 11
+Total findings: 21 (13 blocking, 8 non-blocking)
+Empty findings arrays: 9
+
+MODEL SELECTION / FAILURES
+--------------------------
+- The session-selected free models could not be used for fresh headless calls:
+  deepseek-v4.1-flash-free, seaglass-alpha-free, and hy4-flash-free all returned
+  "Free usage limit reached" via `opencode run`.
+- Fallback `opencode/deepseek-v4.1-flash` was attempted: c06_A completed (349.3s);
+  c10_B timed out after 600s; a 4-worker resume stalled. That run was abandoned
+  at the user's request; no zip was produced from it.
+- A same-file race on c07_B across free models found hy4-flash-free fastest at
+  6.663s with valid JSON. tidepool-alpha-free failed with "Upstream request
+  failed: Model is unavailable"; nemotron-3.5-lightning-free and flint-40b-free
+  were cancelled after ~34s; mimo-v2.6-flash-free was cancelled after ~129.8s.
+- User approved hy4-flash-free for all 20 files. c06_A and c10_B were re-run on
+  hy4 for model consistency; these were not invalid-JSON retries.
+- No call failures in the final hy4 run.
+
+ORDER (SHUFFLED; c07_B PROMOTED TO FIRST AS RACE WINNER)
+--------------------------------------------------------
+ 1. c07_B   6.663s
+ 2. c06_A  96.003s
+ 3. c10_B 195.871s
+ 4. c07_A  95.421s
+ 5. c14_B 130.093s
+ 6. c05_A  82.489s
+ 7. c12_B 179.980s
+ 8. c12_A 124.399s
+ 9. c14_A 173.222s
+10. c02_A  73.821s
+11. c04_A  26.727s
+12. c09_B   8.912s
+13. c02_B 121.538s
+14. c04_B 133.373s
+15. c01_A  15.722s
+16. c10_A  76.293s
+17. c05_B  47.028s
+18. c09_A 156.350s
+19. c06_B  97.219s
+20. c01_B  30.244s
+
+FILES
+-----
+*.json          unedited replies
+sessions.tsv    case -> session ID
+timings.tsv     per-call start/end/duration/tokens
+retries.txt     retry status and consistency-redo notes
+model_race.txt  c07_B free-model race log
+run_log.txt     this file
+Archive:        ../hy4-flash-free.zip

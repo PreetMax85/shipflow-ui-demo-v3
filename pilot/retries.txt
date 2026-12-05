@@ -1,0 +1,2 @@
+[2026-12-04T19:01:11+05:30] c04_B.md -> c04_B.json: initial attempt invalid JSON (rc=0, reason=JSONDecodeError: Expecting value: line 1 column 1 (char 0)); retrying once. Retry result: valid_json=True, rc=0, reason=ok
+[2026-12-04T19:02:52+05:30] c02_B.md -> c02_B.json: initial attempt invalid JSON (rc=0, reason=JSONDecodeError: Expecting value: line 1 column 1 (char 0)); retrying once. Retry result: valid_json=True, rc=0, reason=ok

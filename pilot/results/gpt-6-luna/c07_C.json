@@ -1,0 +1,1 @@
+{"findings":[{"file":"packages/query-core/src/hydration.ts","line":244,"description":"When a resolved pending query already exists in the cache with `fetchStatus: 'fetching'`, hydration preserves that status, so it can still report `isFetching: true` on the first client render despite the available data.","severity":"blocking"}]}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "ShipFlow AI: A Human-Governed Multi-Agent Platform for Requirement-Grounded Code Review and Software Delivery"
+authors:
+  - family-names: Jain
+    given-names: Preet
+  - family-names: Shinde
+    given-names: Atharva
+  - family-names: Hage
+    given-names: Pranit
+  - family-names: Sarala
+    given-names: R.
+date-released: 2026-12-05
+doi: 10.5281/zenodo.24859877
+url: https://github.com/PreetMax85/shipflow-ui-demo-v3
+license: MIT

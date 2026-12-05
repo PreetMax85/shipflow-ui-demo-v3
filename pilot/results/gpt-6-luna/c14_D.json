@@ -1,0 +1,1 @@
+{"findings":[{"file":"pandas/_libs/include/pandas/vendored/klib/khash_python.h","line":214,"description":"The guard treats a bool as unequal to every non-bool type, so comparable pairs such as `True` and `1.0` no longer retain their prior equality, contrary to the requirement to distinguish bool from int only.","severity":"blocking"}]}

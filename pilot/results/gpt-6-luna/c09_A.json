@@ -1,0 +1,1 @@
+{"findings":[{"file":"pandas/_libs/tslibs/timestamps.pyx","line":2330,"description":"If a format contains both `%N` and the literal `^`NS`^`, the final replacement also rewrites that literal, so `strftime` corrupts part of the requested output.","severity":"non-blocking"}]}

@@ -1,0 +1,32 @@
+Model Name: Gemini 4 Hydrogen
+Model ID: opencode/gemini-4-hydrogen
+Harness Version: opencode v2.4.4
+Start Time: 2026-12-04T18:47:57+05:30
+Total Prompts: 20
+Randomized Order: c12_A.md, c05_B.md, c02_A.md, c07_A.md, c09_A.md, c07_B.md, c10_A.md, c14_A.md, c10_B.md, c12_B.md, c06_B.md, c09_B.md, c05_A.md, c04_A.md, c14_B.md, c04_B.md, c01_A.md, c02_B.md, c06_A.md, c01_B.md
+
+--- Runs ---
+[01/20] c12_A.md -> c12_A.json | status=OK | start=2026-12-04T18:47:57+05:30 | end=2026-12-04T18:49:23+05:30 | rc=0 | valid_json=True | retried=False | bytes=679
+[02/20] c05_B.md -> c05_B.json | status=OK | start=2026-12-04T18:49:23+05:30 | end=2026-12-04T18:50:04+05:30 | rc=0 | valid_json=True | retried=False | bytes=669
+[03/20] c02_A.md -> c02_A.json | status=OK | start=2026-12-04T18:50:04+05:30 | end=2026-12-04T18:50:56+05:30 | rc=0 | valid_json=True | retried=False | bytes=1001
+[04/20] c07_A.md -> c07_A.json | status=OK | start=2026-12-04T18:50:56+05:30 | end=2026-12-04T18:51:48+05:30 | rc=0 | valid_json=True | retried=False | bytes=402
+[05/20] c09_A.md -> c09_A.json | status=OK | start=2026-12-04T18:51:48+05:30 | end=2026-12-04T18:52:24+05:30 | rc=0 | valid_json=True | retried=False | bytes=351
+[06/20] c07_B.md -> c07_B.json | status=OK | start=2026-12-04T18:52:24+05:30 | end=2026-12-04T18:53:19+05:30 | rc=0 | valid_json=True | retried=False | bytes=383
+[07/20] c10_A.md -> c10_A.json | status=OK | start=2026-12-04T18:53:19+05:30 | end=2026-12-04T18:54:04+05:30 | rc=0 | valid_json=True | retried=False | bytes=16
+[08/20] c14_A.md -> c14_A.json | status=OK | start=2026-12-04T18:54:04+05:30 | end=2026-12-04T18:54:55+05:30 | rc=0 | valid_json=True | retried=False | bytes=419
+[09/20] c10_B.md -> c10_B.json | status=OK | start=2026-12-04T18:54:55+05:30 | end=2026-12-04T18:55:52+05:30 | rc=0 | valid_json=True | retried=False | bytes=16
+[10/20] c12_B.md -> c12_B.json | status=OK | start=2026-12-04T18:55:52+05:30 | end=2026-12-04T18:56:52+05:30 | rc=0 | valid_json=True | retried=False | bytes=698
+[11/20] c06_B.md -> c06_B.json | status=OK | start=2026-12-04T18:56:52+05:30 | end=2026-12-04T18:58:05+05:30 | rc=0 | valid_json=True | retried=False | bytes=607
+[12/20] c09_B.md -> c09_B.json | status=OK | start=2026-12-04T18:58:05+05:30 | end=2026-12-04T18:58:39+05:30 | rc=0 | valid_json=True | retried=False | bytes=336
+[13/20] c05_A.md -> c05_A.json | status=OK | start=2026-12-04T18:58:39+05:30 | end=2026-12-04T18:59:09+05:30 | rc=0 | valid_json=True | retried=False | bytes=1000
+[14/20] c04_A.md -> c04_A.json | status=OK | start=2026-12-04T18:59:09+05:30 | end=2026-12-04T18:59:39+05:30 | rc=0 | valid_json=True | retried=False | bytes=600
+[15/20] c14_B.md -> c14_B.json | status=OK | start=2026-12-04T18:59:39+05:30 | end=2026-12-04T19:00:34+05:30 | rc=0 | valid_json=True | retried=False | bytes=330
+[16/20] c04_B.md -> c04_B.json | status=OK | start=2026-12-04T19:00:34+05:30 | end=2026-12-04T19:01:42+05:30 | rc=0 | valid_json=True | retried=True | bytes=610
+[17/20] c01_A.md -> c01_A.json | status=OK | start=2026-12-04T19:01:42+05:30 | end=2026-12-04T19:02:00+05:30 | rc=0 | valid_json=True | retried=False | bytes=814
+[18/20] c02_B.md -> c02_B.json | status=OK | start=2026-12-04T19:02:00+05:30 | end=2026-12-04T19:03:48+05:30 | rc=0 | valid_json=True | retried=True | bytes=457
+[19/20] c06_A.md -> c06_A.json | status=OK | start=2026-12-04T19:03:48+05:30 | end=2026-12-04T19:04:47+05:30 | rc=0 | valid_json=True | retried=False | bytes=359
+[20/20] c01_B.md -> c01_B.json | status=OK | start=2026-12-04T19:04:47+05:30 | end=2026-12-04T19:05:08+05:30 | rc=0 | valid_json=True | retried=False | bytes=911
+
+End Time: 2026-12-04T19:05:08+05:30
+Total Failures (non-zero rc or invalid JSON after retry): 0
+Total Retries: 2

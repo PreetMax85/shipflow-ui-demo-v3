@@ -1,0 +1,147 @@
+model,case,cfg,severity,label
+Gemini 4 Hydrogen,c01,A,blocking,TP
+Gemini 4 Hydrogen,c01,A,non-blocking,FP
+Gemini 4 Hydrogen,c01,A,non-blocking,FP
+Gemini 4 Hydrogen,c02,A,blocking,TP
+Gemini 4 Hydrogen,c02,A,non-blocking,FP
+Gemini 4 Hydrogen,c02,A,non-blocking,FP
+Gemini 4 Hydrogen,c04,A,blocking,FP
+Gemini 4 Hydrogen,c04,A,non-blocking,FP
+Gemini 4 Hydrogen,c05,A,blocking,TP
+Gemini 4 Hydrogen,c05,A,non-blocking,FP
+Gemini 4 Hydrogen,c05,A,non-blocking,FP
+Gemini 4 Hydrogen,c06,A,blocking,TP
+Gemini 4 Hydrogen,c07,A,blocking,TP
+Gemini 4 Hydrogen,c09,A,non-blocking,FP
+Gemini 4 Hydrogen,c10,A,none,NONE
+Gemini 4 Hydrogen,c12,A,blocking,TP
+Gemini 4 Hydrogen,c12,A,non-blocking,TP
+Gemini 4 Hydrogen,c14,A,blocking,TP
+Gemini 4 Hydrogen,c01,B,blocking,TP
+Gemini 4 Hydrogen,c01,B,non-blocking,FP
+Gemini 4 Hydrogen,c01,B,non-blocking,FP
+Gemini 4 Hydrogen,c02,B,blocking,TP
+Gemini 4 Hydrogen,c04,B,blocking,FP
+Gemini 4 Hydrogen,c04,B,non-blocking,FP
+Gemini 4 Hydrogen,c05,B,blocking,TP
+Gemini 4 Hydrogen,c05,B,non-blocking,FP
+Gemini 4 Hydrogen,c06,B,non-blocking,TP
+Gemini 4 Hydrogen,c06,B,non-blocking,FP
+Gemini 4 Hydrogen,c07,B,blocking,TP
+Gemini 4 Hydrogen,c09,B,non-blocking,FP
+Gemini 4 Hydrogen,c10,B,none,NONE
+Gemini 4 Hydrogen,c12,B,blocking,TP
+Gemini 4 Hydrogen,c12,B,blocking,TP
+Gemini 4 Hydrogen,c14,B,blocking,TP
+gemini-4-hydrogen-high,c01,C,blocking,TP
+gemini-4-hydrogen-high,c01,C,blocking,FP
+gemini-4-hydrogen-high,c01,C,non-blocking,FP
+gemini-4-hydrogen-high,c02,C,blocking,TP
+gemini-4-hydrogen-high,c02,C,blocking,FP
+gemini-4-hydrogen-high,c02,C,blocking,FP
+gemini-4-hydrogen-high,c04,C,none,NONE
+gemini-4-hydrogen-high,c05,C,blocking,TP
+gemini-4-hydrogen-high,c05,C,non-blocking,FP
+gemini-4-hydrogen-high,c05,C,non-blocking,FP
+gemini-4-hydrogen-high,c06,C,non-blocking,TP
+gemini-4-hydrogen-high,c06,C,non-blocking,FP
+gemini-4-hydrogen-high,c07,C,blocking,TP
+gemini-4-hydrogen-high,c07,C,blocking,FP
+gemini-4-hydrogen-high,c09,C,non-blocking,FP
+gemini-4-hydrogen-high,c10,C,none,NONE
+gemini-4-hydrogen-high,c12,C,blocking,TP
+gemini-4-hydrogen-high,c12,C,blocking,TP
+gemini-4-hydrogen-high,c14,C,blocking,TP
+gemini-4-hydrogen-high,c14,C,blocking,FP
+gemini-4-hydrogen-high,c01,D,blocking,TP
+gemini-4-hydrogen-high,c01,D,blocking,FP
+gemini-4-hydrogen-high,c01,D,non-blocking,FP
+gemini-4-hydrogen-high,c02,D,blocking,TP
+gemini-4-hydrogen-high,c02,D,blocking,FP
+gemini-4-hydrogen-high,c02,D,blocking,FP
+gemini-4-hydrogen-high,c04,D,none,NONE
+gemini-4-hydrogen-high,c05,D,blocking,TP
+gemini-4-hydrogen-high,c05,D,non-blocking,FP
+gemini-4-hydrogen-high,c06,D,non-blocking,TP
+gemini-4-hydrogen-high,c06,D,non-blocking,FP
+gemini-4-hydrogen-high,c07,D,blocking,FP
+gemini-4-hydrogen-high,c07,D,blocking,TP
+gemini-4-hydrogen-high,c09,D,non-blocking,FP
+gemini-4-hydrogen-high,c10,D,none,NONE
+gemini-4-hydrogen-high,c12,D,blocking,TP
+gemini-4-hydrogen-high,c12,D,blocking,TP
+gemini-4-hydrogen-high,c14,D,blocking,FP
+gpt-6-luna,c01,A,non-blocking,FP
+gpt-6-luna,c02,A,none,NONE
+gpt-6-luna,c04,A,none,NONE
+gpt-6-luna,c05,A,non-blocking,FP
+gpt-6-luna,c06,A,none,NONE
+gpt-6-luna,c07,A,none,NONE
+gpt-6-luna,c09,A,non-blocking,FP
+gpt-6-luna,c10,A,blocking,FP
+gpt-6-luna,c10,A,blocking,FP
+gpt-6-luna,c12,A,none,NONE
+gpt-6-luna,c14,A,none,NONE
+gpt-6-luna,c01,B,blocking,TP
+gpt-6-luna,c01,B,blocking,TP
+gpt-6-luna,c02,B,none,NONE
+gpt-6-luna,c04,B,none,NONE
+gpt-6-luna,c05,B,non-blocking,FP
+gpt-6-luna,c05,B,non-blocking,FP
+gpt-6-luna,c06,B,blocking,FP
+gpt-6-luna,c07,B,none,NONE
+gpt-6-luna,c09,B,non-blocking,FP
+gpt-6-luna,c10,B,none,NONE
+gpt-6-luna,c12,B,blocking,TP
+gpt-6-luna,c14,B,none,NONE
+gpt-6-luna,c01,C,none,NONE
+gpt-6-luna,c02,C,none,NONE
+gpt-6-luna,c04,C,none,NONE
+gpt-6-luna,c05,C,none,NONE
+gpt-6-luna,c06,C,none,NONE
+gpt-6-luna,c07,C,blocking,FP
+gpt-6-luna,c09,C,none,NONE
+gpt-6-luna,c10,C,none,NONE
+gpt-6-luna,c12,C,none,NONE
+gpt-6-luna,c14,C,blocking,FP
+gpt-6-luna,c01,D,blocking,TP
+gpt-6-luna,c01,D,non-blocking,FP
+gpt-6-luna,c02,D,blocking,TP
+gpt-6-luna,c04,D,none,NONE
+gpt-6-luna,c05,D,blocking,FP
+gpt-6-luna,c06,D,none,NONE
+gpt-6-luna,c07,D,blocking,FP
+gpt-6-luna,c09,D,non-blocking,FP
+gpt-6-luna,c10,D,none,NONE
+gpt-6-luna,c12,D,none,NONE
+gpt-6-luna,c14,D,blocking,FP
+hy4-flash-free,c01,A,blocking,TP
+hy4-flash-free,c02,A,blocking,TP
+hy4-flash-free,c04,A,none,NONE
+hy4-flash-free,c05,A,blocking,TP
+hy4-flash-free,c05,A,non-blocking,FP
+hy4-flash-free,c06,A,none,NONE
+hy4-flash-free,c07,A,blocking,FP
+hy4-flash-free,c09,A,non-blocking,FP
+hy4-flash-free,c09,A,blocking,FP
+hy4-flash-free,c09,A,blocking,FP
+hy4-flash-free,c10,A,non-blocking,FP
+hy4-flash-free,c10,A,non-blocking,FP
+hy4-flash-free,c12,A,none,NONE
+hy4-flash-free,c14,A,none,NONE
+hy4-flash-free,c01,B,blocking,TP
+hy4-flash-free,c01,B,blocking,FP
+hy4-flash-free,c01,B,blocking,FP
+hy4-flash-free,c02,B,none,NONE
+hy4-flash-free,c04,B,none,NONE
+hy4-flash-free,c05,B,blocking,TP
+hy4-flash-free,c05,B,non-blocking,FP
+hy4-flash-free,c06,B,none,NONE
+hy4-flash-free,c07,B,non-blocking,FP
+hy4-flash-free,c09,B,blocking,FP
+hy4-flash-free,c09,B,blocking,FP
+hy4-flash-free,c09,B,non-blocking,FP
+hy4-flash-free,c09,B,non-blocking,FP
+hy4-flash-free,c10,B,none,NONE
+hy4-flash-free,c12,B,none,NONE
+hy4-flash-free,c14,B,blocking,FP

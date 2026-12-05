@@ -1,0 +1,1 @@
+{"findings":[{"file":"pandas/_libs/tslibs/timestamps.pyx","line":2330,"description":"The fixed `nano_placeholder` can also appear literally in a user-supplied format; when `%N` is present, the final global replacement changes that literal text into the nanosecond value.","severity":"non-blocking"}]}

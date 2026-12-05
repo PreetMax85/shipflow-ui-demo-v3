@@ -1,0 +1,1 @@
+{"findings":[{"file":"pydantic/types.py","line":1884,"description":"Hashing the raw secret while equality uses `compare_digest` leaks information through hash values and makes these secret types unsafe to use in hash-based collections when the value is sensitive.","severity":"non-blocking"}]}

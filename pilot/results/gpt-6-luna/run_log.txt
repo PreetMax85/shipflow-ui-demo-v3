@@ -1,0 +1,114 @@
+ShipFlow Pilot Kit v3 — C/D prompt run
+=====================================
+
+Status: COMPLETE
+Model name: GPT-6 Luna
+Model ID: gpt-6-luna
+Provider: openai (ChatGPT Codex backend via existing ChatGPT OAuth login)
+Model version: gpt-6-luna (exact backend model ID; no separate model version is exposed by the Codex backend)
+Runner: OpenCode v2.4.4
+Command form: opencode run --standalone --format json --archived --agent no-tools --model codex/gpt-6-luna -- "<prompt file content>"
+Agent: no-tools (every tool and permission denied)
+Tool definitions sent: none
+Tool calls observed: 0
+Session policy: one fresh private server/session per prompt; 20 unique session IDs
+Start: 2026-12-05T04:13:16Z
+End: 2026-12-05T04:16:43Z
+Random order: c12_C.md, c02_D.md, c06_D.md, c02_C.md, c09_C.md, c05_C.md, c12_D.md, c01_C.md, c04_D.md, c06_C.md, c01_D.md, c10_D.md, c09_D.md, c07_C.md, c05_D.md, c07_D.md, c14_C.md, c10_C.md, c14_D.md, c04_C.md
+Results: 20/20 valid JSON
+Retries: 0
+Failures: 0
+Replies edited: no
+
+Protocol note
+-------------
+The OpenCode free-model pool returned "Free usage limit reached" for every
+available OpenCode model at run time, and no paid OpenCode provider credential
+was valid. After the user authorized switching models, this run used GPT-6 Luna
+through a custom `codex` OpenCode provider backed by the existing ChatGPT Codex
+OAuth login. The runner was still `opencode run`, one fresh headless private
+server/session per prompt. The agent had every tool and permission denied; the
+requests contained no tool definitions and no tool calls occurred. The prompt
+file content was passed as the sole user message argument. Replies were saved
+unedited.
+
+Runs
+----
+[01/20] c12_C.md -> c12_C.json | status=OK | start=2026-12-05T04:13:16Z | end=2026-12-05T04:13:28Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb97fbf7ffeBpcWX36RqXjAD7 | bytes=15 | valid_json=yes | retried=no | note=completed in initial verified call
+[02/20] c02_D.md -> c02_D.json | status=OK | start=2026-12-05T04:14:16Z | end=2026-12-05T04:14:31Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb971376ffef353QXhOLVxi4z | bytes=407 | valid_json=yes | retried=no
+[03/20] c06_D.md -> c06_D.json | status=OK | start=2026-12-05T04:14:31Z | end=2026-12-05T04:14:43Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb96d808ffeaZtpRBke5CWZkI | bytes=15 | valid_json=yes | retried=no
+[04/20] c02_C.md -> c02_C.json | status=OK | start=2026-12-05T04:14:43Z | end=2026-12-05T04:14:48Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb96ab25ffeAyaGMT1wrHAb1v | bytes=15 | valid_json=yes | retried=no
+[05/20] c09_C.md -> c09_C.json | status=OK | start=2026-12-05T04:14:48Z | end=2026-12-05T04:14:50Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb969677ffeI0D8Ao54G9Lvu8 | bytes=15 | valid_json=yes | retried=no
+[06/20] c05_C.md -> c05_C.json | status=OK | start=2026-12-05T04:14:50Z | end=2026-12-05T04:15:04Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb968c82ffeGa9Zs5kI5hA34h | bytes=15 | valid_json=yes | retried=no
+[07/20] c12_D.md -> c12_D.json | status=OK | start=2026-12-05T04:15:04Z | end=2026-12-05T04:15:16Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb9657b0ffeQobpoguLl6NEAU | bytes=15 | valid_json=yes | retried=no
+[08/20] c01_C.md -> c01_C.json | status=OK | start=2026-12-05T04:15:16Z | end=2026-12-05T04:15:19Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb962758fferwd9EeBxUltym9 | bytes=15 | valid_json=yes | retried=no
+[09/20] c04_D.md -> c04_D.json | status=OK | start=2026-12-05T04:15:19Z | end=2026-12-05T04:15:25Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb961cf3ffedQlo4bY4K08c0A | bytes=15 | valid_json=yes | retried=no
+[10/20] c06_C.md -> c06_C.json | status=OK | start=2026-12-05T04:15:25Z | end=2026-12-05T04:15:27Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb96063bffen3ayrEtCao8PWt | bytes=15 | valid_json=yes | retried=no
+[11/20] c01_D.md -> c01_D.json | status=OK | start=2026-12-05T04:15:27Z | end=2026-12-05T04:15:36Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb95fc55ffe0fuYUDivXBppqJ | bytes=550 | valid_json=yes | retried=no
+[12/20] c10_D.md -> c10_D.json | status=OK | start=2026-12-05T04:15:36Z | end=2026-12-05T04:15:39Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb95dbcbffezvj5brte5cXQb4 | bytes=15 | valid_json=yes | retried=no
+[13/20] c09_D.md -> c09_D.json | status=OK | start=2026-12-05T04:15:39Z | end=2026-12-05T04:15:51Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb95ce5bffeRN4XMV0wNtw358 | bytes=300 | valid_json=yes | retried=no
+[14/20] c07_C.md -> c07_C.json | status=OK | start=2026-12-05T04:15:51Z | end=2026-12-05T04:16:02Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb959dfcffe548RMZ2FtK3NZF | bytes=331 | valid_json=yes | retried=no
+[15/20] c05_D.md -> c05_D.json | status=OK | start=2026-12-05T04:16:02Z | end=2026-12-05T04:16:06Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb95717affexVlv8a2sazjvo3 | bytes=377 | valid_json=yes | retried=no
+[16/20] c07_D.md -> c07_D.json | status=OK | start=2026-12-05T04:16:06Z | end=2026-12-05T04:16:21Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb956389ffesMGz1NVV5HPurs | bytes=356 | valid_json=yes | retried=no
+[17/20] c14_C.md -> c14_C.json | status=OK | start=2026-12-05T04:16:21Z | end=2026-12-05T04:16:26Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb952b60ffeRQbA12WMAkgKwQ | bytes=355 | valid_json=yes | retried=no
+[18/20] c10_C.md -> c10_C.json | status=OK | start=2026-12-05T04:16:26Z | end=2026-12-05T04:16:29Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb9517a5ffe2pjfDbwGYwBZ7T | bytes=15 | valid_json=yes | retried=no
+[19/20] c14_D.md -> c14_D.json | status=OK | start=2026-12-05T04:16:29Z | end=2026-12-05T04:16:36Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb950c8fffehSImydYSAroKDE | bytes=337 | valid_json=yes | retried=no
+[20/20] c04_C.md -> c04_C.json | status=OK | start=2026-12-05T04:16:36Z | end=2026-12-05T04:16:43Z | rc=0 | text_events=1 | tool_events=0 | session=ses_dbb94f039ffeUwoQodrUvHrCwG | bytes=15 | valid_json=yes | retried=no
+
+Summary
+-------
+20/20 replies saved. 20/20 valid JSON. 0 retries. 0 failures. 0 tool events. No reply was edited.
+
+==================================================================================
+v2 A/B BATCH — GPT-6 Luna
+==================================================================================
+Model: GPT-6 Luna
+Exact model ID: gpt-6-luna (provider id: codex)
+Model version: gpt-6-luna (backend model identifier; no separate version string is exposed)
+Backend: OpenAI ChatGPT Codex backend via existing OAuth (baseURL https://chatgpt.com/backend-api/codex)
+Runner: OpenCode v2.4.4, headless: opencode run --standalone --format json --archived --agent no-tools --model codex/gpt-6-luna
+Agent: no-tools; every tool and permission denied; no tool definitions sent
+Model selection note: <MODEL NAME> interpreted as GPT-6 Luna because the task said 'the same way you ran the C and D set'; the C/D batch used this model.
+Prompt set: /home/preet/research/pilot/kit/prompts, files ending _A.md or _B.md (20 files)
+Prompt handling: each file's content passed as the sole user message; prompts were not read or summarized by the runner operator
+Results directory: /home/preet/research/pilot/results/gpt-6-luna
+Start (UTC): 2026-12-05T09:45:03Z
+End (UTC): 2026-12-05T09:47:42Z
+Elapsed seconds: 159
+Random order: /tmp/opencode/v2ab/order.txt (also listed below)
+Per-run metadata: runs.tsv (new A/B rows appended)
+Result files: 20/20 present; 20/20 valid JSON
+Retries: 0 (see retries.txt if nonzero)
+Failures: 0 (see failures list below if nonzero)
+Tool events observed: 0 (0 = no tool use)
+Unique sessions across the 20 calls: 20/20
+Session policy: one fresh --standalone private server/session per call; no session IDs reused
+Reply editing: none; assistant text was extracted verbatim with jq -j from the text events
+
+Randomized order:
+01	c10_A.md
+02	c14_A.md
+03	c07_B.md
+04	c14_B.md
+05	c10_B.md
+06	c09_B.md
+07	c12_A.md
+08	c02_B.md
+09	c01_B.md
+10	c12_B.md
+11	c04_A.md
+12	c06_B.md
+13	c06_A.md
+14	c01_A.md
+15	c05_A.md
+16	c05_B.md
+17	c09_A.md
+18	c04_B.md
+19	c02_A.md
+20	c07_A.md
+
+Failure list: none
+
+Zip: /home/preet/research/pilot/results/gpt-6-luna.zip (contains the whole gpt-6-luna results directory, including C/D and A/B results and logs)
+Pre-existing C/D-only zip preserved at: /home/preet/research/pilot/results/gpt-6-luna_CD.zip
+Zip validation: files=43 json=40 invalid=0

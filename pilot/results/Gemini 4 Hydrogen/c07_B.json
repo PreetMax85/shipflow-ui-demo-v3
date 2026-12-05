@@ -1,0 +1,1 @@
+{"findings":[{"file":"packages/query-core/src/hydration.ts","line":284,"description":"Skipping `query.fetch` when `syncData` is present leaves `dataUpdatedAt` at `0` from the pending dehydrated `state` in both `query.setState` and `queryCache.build`, causing hydrated queries to appear immediately stale and regressing any existing query's `dataUpdatedAt`.","severity":"blocking"}]}

@@ -1,0 +1,1 @@
+{"findings":[{"file":"pandas/_libs/tslibs/timestamps.pyx","line":2337,"description":"Using fixed in-band placeholder strings (`^`NS`^` and `^`PC`^`) corrupts format strings that literally contain `^`PC`^` (turning it into `%`) or `^`NS`^` alongside `%N` (replacing the literal substring with nanoseconds).","severity":"non-blocking"}]}

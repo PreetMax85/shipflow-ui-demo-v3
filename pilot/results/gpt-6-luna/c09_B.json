@@ -1,0 +1,1 @@
+{"findings":[{"file":"pandas/_libs/tslibs/timestamps.pyx","line":2330,"description":"The fixed placeholder can collide with text in the caller’s format string; when `%N` is also present, the final replacement changes that literal text to the nanosecond value.","severity":"non-blocking"}]}

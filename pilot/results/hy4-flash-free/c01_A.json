@@ -1,0 +1,1 @@
+{"findings":[{"file":"pydantic/types.py","line":81,"description":"SecretStr.__eq__ uses secrets.compare_digest() on get_secret_value() strings, but compare_digest raises TypeError for non-ASCII strings, so comparing two SecretStr instances whose secrets contain non-ASCII characters fails instead of returning a boolean.","severity":"blocking"}]}

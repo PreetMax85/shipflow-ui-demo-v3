@@ -1,0 +1,40 @@
+1	c12_C.md	OK	2026-12-05T04:13:16Z	2026-12-05T04:13:28Z	0	1	0	ses_dbb97fbf7ffeBpcWX36RqXjAD7	15	yes	no	completed in initial verified call
+2	c02_D.md	OK	2026-12-05T04:14:16Z	2026-12-05T04:14:31Z	0	1	0	ses_dbb971376ffef353QXhOLVxi4z	407	yes	no	
+3	c06_D.md	OK	2026-12-05T04:14:31Z	2026-12-05T04:14:43Z	0	1	0	ses_dbb96d808ffeaZtpRBke5CWZkI	15	yes	no	
+4	c02_C.md	OK	2026-12-05T04:14:43Z	2026-12-05T04:14:48Z	0	1	0	ses_dbb96ab25ffeAyaGMT1wrHAb1v	15	yes	no	
+5	c09_C.md	OK	2026-12-05T04:14:48Z	2026-12-05T04:14:50Z	0	1	0	ses_dbb969677ffeI0D8Ao54G9Lvu8	15	yes	no	
+6	c05_C.md	OK	2026-12-05T04:14:50Z	2026-12-05T04:15:04Z	0	1	0	ses_dbb968c82ffeGa9Zs5kI5hA34h	15	yes	no	
+7	c12_D.md	OK	2026-12-05T04:15:04Z	2026-12-05T04:15:16Z	0	1	0	ses_dbb9657b0ffeQobpoguLl6NEAU	15	yes	no	
+8	c01_C.md	OK	2026-12-05T04:15:16Z	2026-12-05T04:15:19Z	0	1	0	ses_dbb962758fferwd9EeBxUltym9	15	yes	no	
+9	c04_D.md	OK	2026-12-05T04:15:19Z	2026-12-05T04:15:25Z	0	1	0	ses_dbb961cf3ffedQlo4bY4K08c0A	15	yes	no	
+10	c06_C.md	OK	2026-12-05T04:15:25Z	2026-12-05T04:15:27Z	0	1	0	ses_dbb96063bffen3ayrEtCao8PWt	15	yes	no	
+11	c01_D.md	OK	2026-12-05T04:15:27Z	2026-12-05T04:15:36Z	0	1	0	ses_dbb95fc55ffe0fuYUDivXBppqJ	550	yes	no	
+12	c10_D.md	OK	2026-12-05T04:15:36Z	2026-12-05T04:15:39Z	0	1	0	ses_dbb95dbcbffezvj5brte5cXQb4	15	yes	no	
+13	c09_D.md	OK	2026-12-05T04:15:39Z	2026-12-05T04:15:51Z	0	1	0	ses_dbb95ce5bffeRN4XMV0wNtw358	300	yes	no	
+14	c07_C.md	OK	2026-12-05T04:15:51Z	2026-12-05T04:16:02Z	0	1	0	ses_dbb959dfcffe548RMZ2FtK3NZF	331	yes	no	
+15	c05_D.md	OK	2026-12-05T04:16:02Z	2026-12-05T04:16:06Z	0	1	0	ses_dbb95717affexVlv8a2sazjvo3	377	yes	no	
+16	c07_D.md	OK	2026-12-05T04:16:06Z	2026-12-05T04:16:21Z	0	1	0	ses_dbb956389ffesMGz1NVV5HPurs	356	yes	no	
+17	c14_C.md	OK	2026-12-05T04:16:21Z	2026-12-05T04:16:26Z	0	1	0	ses_dbb952b60ffeRQbA12WMAkgKwQ	355	yes	no	
+18	c10_C.md	OK	2026-12-05T04:16:26Z	2026-12-05T04:16:29Z	0	1	0	ses_dbb9517a5ffe2pjfDbwGYwBZ7T	15	yes	no	
+19	c14_D.md	OK	2026-12-05T04:16:29Z	2026-12-05T04:16:36Z	0	1	0	ses_dbb950c8fffehSImydYSAroKDE	337	yes	no	
+20	c04_C.md	OK	2026-12-05T04:16:36Z	2026-12-05T04:16:43Z	0	1	0	ses_dbb94f039ffeUwoQodrUvHrCwG	15	yes	no	
+1	c10_A.md	OK	2026-12-05T09:45:03Z	2026-12-05T09:45:08Z	0	1	0	ses_dba683883ffeh76LfCChSweRks	638	yes	no	completed in initial verified call
+2	c14_A.md	OK	2026-12-05T09:45:08Z	2026-12-05T09:45:12Z	0	1	0	ses_dba6825ebffesafx4Xp7MFbpfE	15	yes	no	completed in initial verified call
+3	c07_B.md	OK	2026-12-05T09:45:12Z	2026-12-05T09:45:24Z	0	1	0	ses_dba6818d9ffeECkuStrKMLl6h1	15	yes	no	completed in initial verified call
+4	c14_B.md	OK	2026-12-05T09:45:25Z	2026-12-05T09:45:28Z	0	1	0	ses_dba67e755ffeGR7o7RVBRQBsru	15	yes	no	completed in initial verified call
+5	c10_B.md	OK	2026-12-05T09:45:28Z	2026-12-05T09:45:37Z	0	1	0	ses_dba67dad9ffeip0phqZcTv7krh	15	yes	no	completed in initial verified call
+6	c09_B.md	OK	2026-12-05T09:45:37Z	2026-12-05T09:45:49Z	0	1	0	ses_dba67b5acffe8oTLulywJfcUlr	291	yes	no	completed in initial verified call
+7	c12_A.md	OK	2026-12-05T09:45:49Z	2026-12-05T09:45:52Z	0	1	0	ses_dba6786cdffeY2eoD38Y0WCNnB	15	yes	no	completed in initial verified call
+8	c02_B.md	OK	2026-12-05T09:45:52Z	2026-12-05T09:45:54Z	0	1	0	ses_dba677bbaffex3GYb0W2uOzQEP	15	yes	no	completed in initial verified call
+9	c01_B.md	OK	2026-12-05T09:45:54Z	2026-12-05T09:46:04Z	0	1	0	ses_dba67736dffeB6kzhECfg6N6X8	543	yes	no	completed in initial verified call
+10	c12_B.md	OK	2026-12-05T09:46:04Z	2026-12-05T09:46:08Z	0	1	0	ses_dba674d8fffenuV2Ut4ImMgoBw	399	yes	no	completed in initial verified call
+11	c04_A.md	OK	2026-12-05T09:46:08Z	2026-12-05T09:46:21Z	0	1	0	ses_dba673ce8ffemuxygEYd9wl9PD	15	yes	no	completed in initial verified call
+12	c06_B.md	OK	2026-12-05T09:46:21Z	2026-12-05T09:46:24Z	0	1	0	ses_dba670bf0ffeGbyAYYlGW2eht0	319	yes	no	completed in initial verified call
+13	c06_A.md	OK	2026-12-05T09:46:24Z	2026-12-05T09:46:40Z	0	1	0	ses_dba66fe4affeDMw91ATDR8MMhc	15	yes	no	completed in initial verified call
+14	c01_A.md	OK	2026-12-05T09:46:40Z	2026-12-05T09:46:46Z	0	1	0	ses_dba66c136ffe9yGu05tcX4hkPS	293	yes	no	completed in initial verified call
+15	c05_A.md	OK	2026-12-05T09:46:46Z	2026-12-05T09:46:57Z	0	1	0	ses_dba66aad9ffeJgaQ5eBr6R7uPQ	308	yes	no	completed in initial verified call
+16	c05_B.md	OK	2026-12-05T09:46:57Z	2026-12-05T09:47:02Z	0	1	0	ses_dba667dd4ffe4Ua07CpEYCWklP	651	yes	no	completed in initial verified call
+17	c09_A.md	OK	2026-12-05T09:47:03Z	2026-12-05T09:47:16Z	0	1	0	ses_dba666875ffe3I2CkQXnjki4PR	274	yes	no	completed in initial verified call
+18	c04_B.md	OK	2026-12-05T09:47:16Z	2026-12-05T09:47:18Z	0	1	0	ses_dba66346affeWBYj5RVLVJrib4	15	yes	no	completed in initial verified call
+19	c02_A.md	OK	2026-12-05T09:47:18Z	2026-12-05T09:47:30Z	0	1	0	ses_dba662a22ffe12QI9dClDEgiWJ	15	yes	no	completed in initial verified call
+20	c07_A.md	OK	2026-12-05T09:47:30Z	2026-12-05T09:47:42Z	0	1	0	ses_dba65feecffe1Vc9hv0pU5d5og	15	yes	no	completed in initial verified call
